@@ -1,1 +1,1 @@
-Welcome to the frontend-data wiki!
+Welcome to the functional-programming wiki!
