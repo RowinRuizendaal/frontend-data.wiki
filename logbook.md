@@ -159,3 +159,16 @@ Today I've had a talk with Laurens talking about my code and visualization, I wa
 ###### **09-10-2020 - Feedback, working on visualisation**
 
 Today I started to make, my visualization more looks and style, with hovering tooltips and click event, also I've managed to make a dropdown with specific values of my dataset, this took me longer than expected because of a select D3 problem which I encountered.
+
+
+###### **10-10-2020 - Feedback, working on visualisation**
+
+I've updated my wikim and tried to refactor some code
+
+###### **11-10-2020 - Filter with dots**
+
+Implemented a filter on the map with payment methods, so you can now press the button and the dot will apear on the map where you can pay at a certain point with the payment method.
+
+###### **12-10-2020 - Filter with dots**
+
+Implemented a barchart where you can compare prices with diffrent parking spots, this took me big time to fix with enter, exit and remove
