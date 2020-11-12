@@ -3,7 +3,7 @@
 * 📖 [RDW data insights](https://github.com/RowinRuizendaal/frontend-data/wiki/insights)
 
  ### **Functional programming**
-* 💻 [Functional programming explained](https://github.com/RowinRuizendaal/frontend-data/wiki/frontend-data)
+* 💻 [Functional programming explained](https://github.com/RowinRuizendaal/frontend-data/wiki/functional-programming)
 
  ### **Datasets**
 * 📊 [Datavisualisation dataset](https://github.com/RowinRuizendaal/frontend-data/wiki/datasets)
